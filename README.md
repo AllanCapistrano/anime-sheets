@@ -92,7 +92,7 @@
 
 [^4]: Recomenda-se renomear o arquivo `.json` baixado para `creds.json`.
 
-[^5]: As URLs curtas melhoram a exibição da tabela, porém, caso não queira encurtar as URLs basta não preencher esse campo.
+[^5]: As URLs curtas melhoram a exibição da tabela, porém, caso não queira encurtar as URLs basta não preencher esse campo. Com o token configurado, o programa reutiliza links curtos entre execuções. Para renovar os links, feche o programa e apague `.cache/bitly.sqlite3`. O cache é separado por token e não armazena o token nem a URL original.
 
 ---
 
